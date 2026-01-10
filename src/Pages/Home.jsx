@@ -4,12 +4,9 @@ import MainLayout from '../Templates/MainLayout'
 const Home = () => {
     return (
         <MainLayout>
-            <h1>หน้าหลัก</h1>
-            <hr />
-            <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                Eaque, molestias!
-            </p>
+            <div className="bg-blue-100">
+            <img src="photo.jpg" alt="photo" className="w-screen h-screen object-contain"/>
+            </div>
         </MainLayout>
     )
 }

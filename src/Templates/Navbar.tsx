@@ -7,7 +7,7 @@ const Navbar = () => {
         
         {/* Logo / Title */}
         <h1 className="text-xl font-semibold">
-          MyApp
+          NVC Training Center
         </h1>
 
         {/* Menu */}
@@ -34,20 +34,7 @@ const Navbar = () => {
                 }`
               }
             >
-              About
-            </NavLink>
-          </li>
-
-          <li>
-            <NavLink
-              to="/product"
-              className={({ isActive }) =>
-                `hover:text-yellow-300 ${
-                  isActive ? "text-yellow-400 font-semibold" : ""
-                }`
-              }
-            >
-              Product
+              หลักสูตรที่เปิดสอน
             </NavLink>
           </li>
 
@@ -60,7 +47,7 @@ const Navbar = () => {
                 }`
               }
             >
-              Contact
+              ติดต่อ
             </NavLink>
           </li>
         </ul>

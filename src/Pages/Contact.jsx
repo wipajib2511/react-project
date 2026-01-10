@@ -6,9 +6,11 @@ const Contact = () => {
         <MainLayout>
             <h1>ติดต่อ</h1>
             <hr />
+            <b>NVC Training Center</b>
             <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                Eaque, molestias!
+                <b>Address:</b> 90 Tesa Rd. , Mueang, Nakhon Patthom 73000 <br />
+                <b>Tel:</b> 034-252790 <br />
+                <b>E-mail:</b> admin@nvctrainingcenter.com <br />
             </p>
         </MainLayout>
     )
